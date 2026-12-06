@@ -78,4 +78,13 @@ const getStats = asyncHandler(async (req, res) => {
   });
 });
 
-module.exports = { listProviders, verifyProvider, getStats };
+const listBookings = asyncHandler(async (req, res) => {
+  const bookings = await Booking.find()
+    .populate('customer', 'name')
+    .populate('provider', 'name')
+    .populate('service', 'title category')
+    .sort({ createdAt: -1 });
+  res.json({ count: bookings.length, bookings });
+});
+
+module.exports = { listProviders, verifyProvider, getStats, listBookings };
