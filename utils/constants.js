@@ -1,5 +1,5 @@
 const ROLES = ['Customer', 'Provider', 'Admin'];
-const CATEGORIES = ['Home Repair', 'Healthcare', 'Bill Assistance', 'Tutoring'];
+const CATEGORIES = ['Home Repair', 'Healthcare', 'Bill Assistance', 'Tutoring', 'Cleaning'];
 const BOOKING_STATUSES = ['Requested', 'Accepted', 'On the way', 'In Progress', 'Completed', 'Cancelled'];
 const VERIFICATION_STATUSES = ['Pending', 'Verified', 'Rejected'];
 
