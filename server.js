@@ -14,7 +14,7 @@ const app = express();
 app.set('trust proxy', 1); // correct req.protocol behind Vercel / tunnels
 
 // ---- CORS: CLIENT_URL may be a comma-separated list of origins ------------
-const allowedOrigins = (process.env.CLIENT_URL || 'http://localhost:5173')
+const allowedOrigins = (process.env.CLIENT_URL || 'https://sahulat-frontend576-rho.vercel.app')
   .split(',')
   .map((o) => o.trim().replace(/\/$/, ''))
   .filter(Boolean);
